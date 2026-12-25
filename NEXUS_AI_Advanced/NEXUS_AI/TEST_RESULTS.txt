@@ -1,0 +1,11 @@
+test_frontend_and_guard (test_app.NexusTests.test_frontend_and_guard) ... ok
+test_memory_document_chat (test_app.NexusTests.test_memory_document_chat) ... ok
+test_offline (test_app.NexusTests.test_offline) ... ok
+test_reject (test_app.NexusTests.test_reject) ... ok
+test_route (test_app.NexusTests.test_route) ... ok
+test_task_approval (test_app.NexusTests.test_task_approval) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.117s
+
+OK

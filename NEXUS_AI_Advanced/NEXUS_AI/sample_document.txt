@@ -1,0 +1,2 @@
+NEXUS AI demonstration document
+The project uses FastAPI for backend endpoints and SQLite for persistent storage. Ollama runs the language model locally. The Document agent retrieves text chunks using cosine similarity. The Planner agent requires approval before saving a task proposed through chat.
